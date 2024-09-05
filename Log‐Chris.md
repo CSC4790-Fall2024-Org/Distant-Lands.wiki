@@ -5,4 +5,5 @@
 | 8/29/24 | Posted Team Idea | OC  | 10 |
 | 9/2/24 | Formed GitHub Team | OC | 25 |
 | 9/3/24 | Posted Abstract | OC | 5 |
+| 9/5/24 | Updated Abstract | OC | 20 |
 
