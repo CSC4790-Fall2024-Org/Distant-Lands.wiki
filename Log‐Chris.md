@@ -1,9 +1,11 @@
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
+| Week 1 (8/26-9/1)
 | 8/26/24 | Confirmed Team  | IC  | 20  |
 | 8/28/24 | Brainstormed | IC/OC  | 60  |
 | 8/29/24 | Posted Team Idea | OC  | 10 |
+| Week 2 (9/2-9/8)
 | 9/2/24 | Formed GitHub Team | OC | 25 |
 | 9/3/24 | Posted Abstract | OC | 5 |
 | 9/5/24 | Updated Abstract | OC | 20 |
-
+| 9/5/24 | Added to Kanban | OC |
