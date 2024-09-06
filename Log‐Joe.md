@@ -1,5 +1,10 @@
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 8/26/24  | sentence fragment  | IC  | 20  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Week 1 (8/26-9/1)
+| 8/26/24  | Confirmed Team  | IC  | 20  |
+| 8/28/24  | Brainstormed  | IC/OC  | 60  |
+| 8/29/24  | Posted Team Idea  | OC  | 10  |
+| Week 2 (9/2-9/8)
+| 9/2/24 | Quest 2 Maintenance | OC | 40 |
+| 9/3/24 | Unity Account Setup | IC/OC | 30 |
+| 9/6/24 | Github and Kanban Board Setup | IC | 50 | 
