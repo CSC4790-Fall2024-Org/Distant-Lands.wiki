@@ -1,6 +1,6 @@
 **360 Perspective** 
 
-Primary Users
+   Primary Users
 
 Gamers: Seamless immersive experience, minimal delay, functionality, optimized, reliability
 
