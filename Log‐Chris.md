@@ -9,3 +9,6 @@
 | 9/3/24 | Posted Abstract | OC | 5 |
 | 9/5/24 | Updated Abstract | OC | 20 |
 | 9/5/24 | Added to Kanban | OC |
+| Week 3 (9/9-9/15) 
+| 9/9/24 | Researched Competition | IC | 45 |
+| 9/9/24 | 
