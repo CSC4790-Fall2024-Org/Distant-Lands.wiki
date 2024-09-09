@@ -28,6 +28,15 @@
     * some loading phase imagery (complexity relies on efficiency of app)
     * exploration > intractability
 
+**Scope**
+  IN
+    * real-time generation
+    * AI-driven asset selection
+    * Optimized for exploration
+  OUT
+    * fully interactive 
+    * complex AI interactions
+    * multiplayer functionality
  
      
 
