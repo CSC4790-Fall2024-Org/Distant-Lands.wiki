@@ -2,12 +2,12 @@
 
   Primary Users
 
-    *  Gamers: Seamless immersive experience, minimal delay, functionality, optimized, reliability
+    Gamers: Seamless immersive experience, minimal delay, functionality, optimized, reliability
 
-    *  Developers: Used to prototype environments for games/apps
+    Developers: Used to prototype environments for games/apps
   Secondary User
 
-    * Testers: Look for bugs in tool, performance issues, help ensure Gamers demands/expectations
+    Testers: Look for bugs in tool, performance issues, help ensure Gamers demands/expectations
 
 **User Stories**
 
