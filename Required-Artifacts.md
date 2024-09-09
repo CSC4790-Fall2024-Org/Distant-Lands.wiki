@@ -70,6 +70,20 @@ OUT
 
 * multiplayer functionality
  
+**Competing Products**
+
+* VR Chat, Dreams, MetaVerse
+
+* Our product generates explorable environments instantly based on user prompts in real time. Lowers barrier to entry, no manual work required.
+
+**Feasibility**
+
+Libraries/APIs
+
+* Unity Asset Store (3D models, textures, etc.)
+* TensorFlow (Train AI)
+* NLP Libraries (spaCy and Hugging Face Transformers; process prompt --> convert inputs for AI)
+
      
 
 
