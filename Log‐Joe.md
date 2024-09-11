@@ -8,3 +8,7 @@
 | 9/2/24 | Quest 2 Maintenance | OC | 40 |
 | 9/3/24 | Unity Account Setup | IC/OC | 30 |
 | 9/6/24 | Github and Kanban Board Setup | IC | 50 | 
+| Week 3 (9/9-9/13)
+| 9/9/24 | Unity Research | IC/OC | 120 |
+| 9/10/24 | Unity AI research | OC | 50 |
+| 9/11/24 | Unity Research and Beginner Testing | IC/OC | 
