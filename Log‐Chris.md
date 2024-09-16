@@ -12,3 +12,4 @@
 | Week 3 (9/9-9/15) 
 | 9/9/24 | Researched Competition | IC | 45 |
 | 9/9/24 | Add Release 1 Artifacts | IC/OC | 120 |
+| 9/15/24 | Made Release 1 Demo PowerPoint | OC | 40 |
