@@ -11,4 +11,9 @@
 | Week 3 (9/9-9/13)
 | 9/9/24 | Unity Research | IC/OC | 120 |
 | 9/10/24 | Unity AI research | OC | 50 |
-| 9/11/24 | Unity Research and Beginner Testing | IC/OC | 
+| 9/11/24 | Unity Research and Beginner Testing | IC/OC | 180 |
+| 9/12/24 | Gaia Research | OC | 75 |
+| 9/13/24 | Demo 1 Work | OC | 60 |
+| Week 4 (9/16-9/20)
+| 9/16/24 | Gaia Testing | IN/OC | 70 |
+| 9/18/24 | Github Updates/AI compatibility research with Gaia | IC/OC |
