@@ -1,3 +1,5 @@
+Release 1
+
 **360 Perspective** 
 
 Primary Users
@@ -66,6 +68,13 @@ Libraries/APIs
 * Unity Asset Store (3D models, textures, etc.)
 * TensorFlow (Train AI)
 * NLP Libraries (spaCy and Hugging Face Transformers; process prompt --> convert inputs for AI)
+
+Release 2
+
+Gaia AI interaction (Landscape Creation)
+
+* 1) OpenAI GPT w/ Landscape descriptors used with Gaia Pro 2021
+* 2) Google Dialogflow w/ Structured Landscape Queries 
 
      
 
