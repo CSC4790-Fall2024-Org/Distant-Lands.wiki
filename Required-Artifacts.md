@@ -73,8 +73,8 @@ Release 2
 
 Gaia AI interaction (Landscape Creation)
 
-* 1) OpenAI GPT w/ Landscape descriptors used with Gaia Pro 2021
-* 2) Google Dialogflow w/ Structured Landscape Queries 
+1) OpenAI GPT w/ Landscape descriptors used with Gaia Pro 2021
+2) Google Dialogflow w/ Structured Landscape Queries 
 
      
 
