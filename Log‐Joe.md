@@ -15,5 +15,9 @@
 | 9/12/24 | Gaia Research | OC | 75 |
 | 9/13/24 | Demo 1 Work | OC | 60 |
 | Week 4 (9/16-9/20)
-| 9/16/24 | Gaia Testing | IN/OC | 70 |
-| 9/18/24 | Github Updates/AI compatibility research with Gaia | IC/OC |
+| 9/16/24 | Gaia Testing | IC/OC | 70 |
+| 9/18/24 | Github Updates/AI compatibility research with Gaia | IC/OC | 120 |
+| Week 5 (9/23-9/27) 
+| 9/23/24 | Buddy Team Referencing | IC | 50 |
+| 9/25/24 | Github Updates, Gaia compatibility testing | IC/OC | 
+
