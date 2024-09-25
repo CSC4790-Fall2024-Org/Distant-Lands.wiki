@@ -18,4 +18,6 @@
 | 9/18/24 | Retrospective added to Wiki | IC | 5 |
 | 9/20/24 | Testing of Unity Assets | OC | 50
 | Week 5 (9/23-9/29)
-| 9/23/24 | Research Skybox / Gaia.ai w/ chat.ai Integration 
+| 9/23/24 | Research Skybox | IC | 50 |
+| 9/25/24 | Gaia AI Chat AI Integration | IC | 50|
+| 9/26/24 | Kanban Board, Presentation, Abstract Update, Diagram 
