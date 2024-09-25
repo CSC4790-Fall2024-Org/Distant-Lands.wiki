@@ -76,6 +76,14 @@ Gaia AI interaction (Landscape Creation)
 1) OpenAI GPT w/ Landscape descriptors used with Gaia Pro 2021
 2) Google Dialogflow w/ Structured Landscape Queries 
 
+Skybox Process
+
+1) Set Up Audio Input for Voice Prompts (Unity microphone API)
+2) Send Prompt to AI Image Generator (DALL-E, Stable Diffusion)
+3) Convert AI Image to Unity Skybox
+4) Integrate Voice Input w/ Skybox Generation
+5) Optimize for 360 Skybox
+
      
 
 
