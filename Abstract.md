@@ -3,6 +3,8 @@ VR software that leverages AI to dynamically generate immersive environments bas
 Buddy Team feedback:
 Clarify Ai role, Provide proper parameters, Internet reference process, Ensure feasible scope
 
-Updated Abstract
+Updated Abstract - Release 1
 
 Our VR software uses AI to dynamically generate immersive environments based on user prompts. The AI interprets prompts using natural language processing, searches royalty-free databases for references, and integrates Unity assets from a curated library to build unique environments in near real-time. Users can freely explore these AI-generated worlds, with environments optimized for smooth performance and exploration within defined boundaries.
+
+Updated Abstract - Release 2
