@@ -19,8 +19,10 @@
 | 9/20/24 | Testing of Unity Assets | OC | 50
 | Week 5 (9/23-9/29)
 | 9/23/24 | Research Skybox | IC | 50 |
-| 9/25/24 | Gaia AI Chat AI Integration | IC | 50|
+| 9/25/24 | Gaia AI & Chat AI Integration | IC | 50 |
 | 9/26/24 | Kanban Board Update | OC | 5 |
 | Week 6 (9/30-10-6) 
-| 9/30/24 | Diagram | IC | 
+| 9/30/24 | Flow Chart Diagram | IC | 25 |
+| 9/30/24 | Update Kanban & Wiki | IC | 25 |
+| 9/30/24 | Release 2 & 3 Planning | IC/OC | 50 |
 | 10/5/24 | Presentation / Abstract Update
