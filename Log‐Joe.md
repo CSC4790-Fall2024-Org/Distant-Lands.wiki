@@ -19,5 +19,8 @@
 | 9/18/24 | Github Updates/AI compatibility research with Gaia | IC/OC | 120 |
 | Week 5 (9/23-9/27) 
 | 9/23/24 | Buddy Team Referencing | IC | 50 |
-| 9/25/24 | Github Updates, Gaia compatibility testing | IC/OC | 
+| 9/25/24 | Github Updates, Gaia compatibility testing | IC/OC | 80 |
+| 9/27/24 | Research on ChatGPT/Voice Recognition | IC/OC | 130 |
+| Week 6 (9/30-10/4)
+| 9/30/24 | 
 
