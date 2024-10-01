@@ -1,4 +1,4 @@
-Release 2 (Skeleton)
+(Skeleton)
 
 Focuses 
 * Audio Integration
