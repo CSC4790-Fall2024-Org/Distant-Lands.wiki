@@ -26,4 +26,5 @@
 | 9/30/24 | Update Kanban & Wiki | IC | 25 |
 | 9/30/24 | Release 2 & 3 Planning | IC/OC | 50 |
 | 9/30/24 | Org Releases for Comprehension | OC | 15 |
+|       | Update Release 1 | OC |
 | 10/5/24 | Presentation / Abstract Update
