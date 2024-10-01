@@ -1,4 +1,4 @@
-Release 1 (Brain)
+(Brain)
 
 **360 Perspective** 
 
