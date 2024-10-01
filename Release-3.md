@@ -1,4 +1,4 @@
-Release 3 (Meat)
+(Meat)
 
 Skybox Process
 
