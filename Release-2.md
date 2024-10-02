@@ -4,6 +4,13 @@ Focuses
 * Audio Integration
 * Landscape Generation
 
+Velocity
+AS of Sprint 6, still refining approach to calculating project velocity due to ongoing development and integration of multiple AI components (Gaia AI, Skybox AI, and voice recognition)
+
+We will start tracking time spent per task and assign story points to each task to improve velocity tracking for future sprints. This will help us better plan and estimate our workload for Release 3.
+
+* Sprint 6
+
 Audio 
 
 1) Set Up Audio Input for Voice Prompts (Unity microphone API)
