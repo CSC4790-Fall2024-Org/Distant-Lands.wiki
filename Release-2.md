@@ -1,10 +1,10 @@
 (Skeleton)
 
-Focuses 
-* Audio Integration
-* Landscape Generation
+*Focuses*
+1) Audio Integration
+2) Landscape Generation
 
-Velocity
+^Velocity
 
 * As of Sprint 6, still refining approach to calculating project velocity due to ongoing development and integration of multiple AI components (Gaia AI, Skybox AI, and voice recognition)
 
