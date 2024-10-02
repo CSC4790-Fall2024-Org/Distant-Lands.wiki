@@ -12,12 +12,12 @@
 
 *AI Integration*
 
-1) Gaia AI - procedurally generate landscapes based on the user’s voice description (if a player says, "mountainous terrain with rivers," Gaia adjusts the terrain, elevation, and vegetation to match the prompt)
+1) Gaia AI -- procedurally generate landscapes based on the user’s voice description (if a player says, "mountainous terrain with rivers," Gaia adjusts the terrain, elevation, and vegetation to match the prompt)
 * Pros: 
-- provides a vast range of customization, allowing for highly varied environments 
-- integration with Unity is smooth and gives us the flexibility to tweak parameters 
-* Cons
-- some landscape parameters are difficult to fine-tune based solely on voice prompts, and additional work is needed to ensure the landscape aligns perfectly with user expectations
+  1) provides a vast range of customization, allowing for highly varied environments 
+  2) integration with Unity is smooth and gives us the flexibility to tweak parameters 
+* Cons:
+  1) some landscape parameters are difficult to fine-tune based solely on voice prompts, and additional work is needed to ensure the landscape aligns perfectly with user expectations
 
 * Skybox AI
 1) used to dynamically generate skyboxes that reflect the player’s voice prompt ("a starry night sky over a desert")
