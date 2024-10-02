@@ -5,11 +5,10 @@ Focuses
 * Landscape Generation
 
 Velocity
-AS of Sprint 6, still refining approach to calculating project velocity due to ongoing development and integration of multiple AI components (Gaia AI, Skybox AI, and voice recognition)
 
-We will start tracking time spent per task and assign story points to each task to improve velocity tracking for future sprints. This will help us better plan and estimate our workload for Release 3.
+* As of Sprint 6, still refining approach to calculating project velocity due to ongoing development and integration of multiple AI components (Gaia AI, Skybox AI, and voice recognition)
 
-* Sprint 6
+* We will start tracking time spent per task and assign story points to each task to improve velocity tracking for future sprints. This will help us better plan and estimate our workload for Release 3
 
 Audio 
 
