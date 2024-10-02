@@ -14,7 +14,7 @@ AI Integration
 
 * Gaia AI
 1) procedurally generate landscapes based on the user’s voice description (if a player says, "mountainous terrain with rivers," Gaia adjusts the terrain, elevation, and vegetation to match the prompt)
-** Pros 
+* Pros 
 - provides a vast range of customization, allowing for highly varied environments 
 - integration with Unity is smooth and gives us the flexibility to tweak parameters 
 ** Cons
