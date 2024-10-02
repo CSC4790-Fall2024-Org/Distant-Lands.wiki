@@ -4,7 +4,7 @@
 1) Audio Integration
 2) Landscape Generation
 
-^Velocity
+*Velocity*
 
 * As of Sprint 6, still refining approach to calculating project velocity due to ongoing development and integration of multiple AI components (Gaia AI, Skybox AI, and voice recognition)
 
@@ -12,8 +12,8 @@
 
 *AI Integration*
 
-* Gaia AI
-1) procedurally generate landscapes based on the user’s voice description (if a player says, "mountainous terrain with rivers," Gaia adjusts the terrain, elevation, and vegetation to match the prompt)
+1) Gaia AI
+* procedurally generate landscapes based on the user’s voice description (if a player says, "mountainous terrain with rivers," Gaia adjusts the terrain, elevation, and vegetation to match the prompt)
 * Pros: 
 - provides a vast range of customization, allowing for highly varied environments 
 - integration with Unity is smooth and gives us the flexibility to tweak parameters 
