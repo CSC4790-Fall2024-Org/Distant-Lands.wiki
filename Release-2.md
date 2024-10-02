@@ -32,12 +32,12 @@
 * Cons:
   1) speech recognition accuracy can vary depending on the complexity of the user's input, requiring us to implement error handling and fallback options
 
-Audio 
+*Audio*
 
 1) Set Up Audio Input for Voice Prompts (Unity microphone API)
 2) Link with Gaia AI
 
-Gaia AI interaction (Landscape Creation)
+*Gaia AI interaction* (Landscape Creation)
 
 1) OpenAI GPT w/ Landscape descriptors used with Gaia Pro 2021
 2) Google Dialogflow w/ Structured Landscape Queries 
