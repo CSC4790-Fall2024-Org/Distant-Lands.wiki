@@ -26,7 +26,7 @@
   1) generating high-quality skyboxes quickly is challenging 
   2) AI image generation requires optimization to ensure skyboxes are applied without long delay
 
-3) Voice Integration --> Google Speech-to-Text API to convert the player’s voice commands into text triggering the landscape and skybox generation processes
+3) Voice Integration --> Unity Microphone API to convert the player’s voice commands into text triggering the landscape and skybox generation processes
 * Pros: 
   1) creates a natural way for players to interact with the system, allowing for seamless environment generation based on user input
 * Cons:
