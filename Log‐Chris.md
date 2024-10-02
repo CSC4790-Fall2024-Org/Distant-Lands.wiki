@@ -14,7 +14,7 @@
 | 9/9/24 | Add Release 1 Artifacts | IC/OC | 120 |
 | 9/15/24 | Made Release 1 Demo PowerPoint | OC | 40 |
 | Week 4 (9/16-9/22) 
-| 9/18/24 | BliuePrint for Demo 2 | IC | 30
+| 9/18/24 | BluePrint for Demo 2 | IC | 30
 | 9/18/24 | Retrospective added to Wiki | IC | 5 |
 | 9/20/24 | Testing of Unity Assets | OC | 50
 | Week 5 (9/23-9/29)
