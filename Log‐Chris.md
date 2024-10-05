@@ -27,5 +27,6 @@
 | 9/30/24 | Release 2 & 3 Planning | IC/OC | 50 |
 | 9/30/24 | Org Releases for Comprehension | OC | 15 |
 | 10/2/24 | Updated Release 2 (Sprint 6) | IC | 50 |
-|       | Update Release 1 | OC |
-| 10/5/24 | Presentation / Abstract Update
+| 10/5/24 | Update Release 1 | OC | 45 |
+| 10/5/24 | Acquired API Key | OC | 10 | 
+| 10/6/24 | Presentation / Abstract Update
