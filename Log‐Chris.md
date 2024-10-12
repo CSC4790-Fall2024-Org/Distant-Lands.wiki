@@ -29,4 +29,4 @@
 | 10/2/24 | Updated Release 2 (Sprint 6) | IC | 50 |
 | 10/5/24 | Update Release 1 | OC | 45 |
 | 10/5/24 | Acquired API Key | OC | 10 | 
-| 10/6/24 | Presentation / Abstract Update
+| 10/6/24 | Presentation | OC | 10 |
