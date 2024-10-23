@@ -22,5 +22,16 @@
 | 9/25/24 | Github Updates, Gaia compatibility testing | IC/OC | 80 |
 | 9/27/24 | Research on ChatGPT/Voice Recognition | IC/OC | 130 |
 | Week 6 (9/30-10/4)
-| 9/30/24 | 
+| 9/30/24 | Research on WitAI, Voice Recognition | OC | 60 |
+| 10/01/24 | WitAI / Release 2 planning | IN/OC | 100 |
+| 10/04/24 | Gaia Parameter Testing / World Building | OC | 180 |
+| 10/05/24 | World Building / VR Integration Testing | OC | 160 |
+| Week 7 (10/7-10/13)
+| 10/07/24 | Release 2 Presentation | IN | 5 |
+| 10/09/24 | VR Camera Testing | OC | 60 |
+| Week 8 (10/14-10/20)
+| Fall Break |
+| Week 9 (10/21-10/25)
+| 10/21/24 | VR Camera Testing | OC | 45 |
+| 10/23/24 | Updated Wiki, Kanban Board, Release 3 Planning | IN | 50 |
 
