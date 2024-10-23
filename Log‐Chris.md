@@ -21,7 +21,7 @@
 | 9/23/24 | Research Skybox | IC | 50 |
 | 9/25/24 | Gaia AI & Chat AI Integration | IC | 50 |
 | 9/26/24 | Kanban Board Update | OC | 5 |
-| Week 6 (9/30-10-6) 
+| Week 6 (9/30-10/6) 
 | 9/30/24 | Flow Chart Diagram | IC | 25 |
 | 9/30/24 | Update Kanban & Wiki | IC | 25 |
 | 9/30/24 | Release 2 & 3 Planning | IC/OC | 50 |
@@ -30,3 +30,12 @@
 | 10/5/24 | Update Release 1 | OC | 45 |
 | 10/5/24 | Acquired API Key | OC | 10 | 
 | 10/6/24 | Presentation | OC | 10 |
+| Week 7 (10/7-10/13) 
+| 10/7/24 | Presented Release 2 | IC | 5
+| 10/9/24 | Prepared for Release 3 | OC | 25
+| 10/11/24 | Researched AI Skybox Integration | OC | 40 
+| Week 8 (10/14-10/20)
+| 10/.../24 | Took Break to Prevent Burnout |
+| Week 9 (10/21-10/27)
+| 10/23/24 | Updated Kanban board | IC | 5
+| 10/23/24 | Updated Log | IC | 20 
