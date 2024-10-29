@@ -43,4 +43,4 @@
 | 10/29/24 | Added Read.me for Project setup | OC | 25
 | 10/29/24 | Added Meeting Log from Release 2 onwards | OC | 10
 | 10/29/24 | Release 2 Retrospective | OC | 20
-
+| 10/29/24 | Abstract 2 | OC | 10
