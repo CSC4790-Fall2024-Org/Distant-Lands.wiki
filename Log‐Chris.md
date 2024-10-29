@@ -39,3 +39,7 @@
 | Week 9 (10/21-10/27)
 | 10/23/24 | Updated Kanban board | IC | 5
 | 10/23/24 | Updated Log | IC | 20 
+| Week 10 (10/28-11/3)
+| 10/28/24 | 
+| 10/29/24 | Added Read.me for Project setup | OC | 25
+| 10/29/34 | Added Meeting Log from Release 2 onwards | OC | 10
