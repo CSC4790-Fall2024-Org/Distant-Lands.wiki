@@ -34,4 +34,9 @@
 | Week 9 (10/21-10/25)
 | 10/21/24 | VR Camera Testing | OC | 45 |
 | 10/23/24 | Updated Wiki, Kanban Board, Release 3 Planning | IN | 50 |
+| 10/25/24 | Github Project Push Testing | OC | 60 |
+| Week 10 (10/28-11/1)
+| 10/28/24 | Organized To-Do for this Week | IN | 50 |
+| 10/29/24 | Successful upload of a test project to a github repo, issues with Distant-Lands Project push | OC | 80 |
+| 10/30/24 | Clean restart of Distant-Lands Unity Project, new Unity Project, saved in a new location on PC, complete reinstall of github LFS | OC |
 
