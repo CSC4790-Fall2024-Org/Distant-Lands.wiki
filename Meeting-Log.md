@@ -7,7 +7,7 @@ Location: Mendel G87
 
 September 2024
 
-September 2 (Friday) - Discussed initial project ideas, team roles, and set up GitHub repository
+--> September 2 (Friday) - Discussed initial project ideas, team roles, and set up GitHub repository
 September 4 (Monday) - Brainstormed voice-to-text feature and landscape generation approaches
 September 6 (Wednesday) - Reviewed project scope and outlined tasks for Release 1
 September 8 (Friday) - Tested Unity assets and confirmed compatibility with VR hardware
