@@ -46,3 +46,4 @@
 | 10/29/24 | Abstract 2 | OC | 10
 | 10/30/24 | Finalized Release 2 Fixes | IC | 50
 | 10/30/24 | Added Read.me Code | OC | 45
+| 10/30/24 | Created Meeting Log | OC | 30
