@@ -44,3 +44,5 @@
 | 10/29/24 | Added Meeting Log from Release 2 onwards | OC | 10
 | 10/29/24 | Release 2 Retrospective | OC | 20
 | 10/29/24 | Abstract 2 | OC | 10
+| 10/30/24 | Finalized Release 2 Fixes | IC | 50
+| 10/30/24 | Added Read.me Code | OC | 45
