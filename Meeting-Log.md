@@ -4,6 +4,7 @@ Regular In-Class Meetings
 Schedule: Every Monday, Wednesday, and Friday
 Time: 11:45 AM - 12:35 PM
 Location: Mendel G87
+
 September 2024
 
 September 2 (Friday) - Discussed initial project ideas, team roles, and set up GitHub repository
