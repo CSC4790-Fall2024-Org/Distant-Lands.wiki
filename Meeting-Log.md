@@ -45,4 +45,8 @@ October 5 (Thursday) - 4:00 PM - 5:00 PM - Virtual meeting for GitHub Wiki updat
 
 October 15 (Sunday) - 3:00 PM - 4:00 PM - Final review of Release 2 demo presentation
 
+November 2024
+
+November 1 (Monday) - In class/Zoom continued to work on committing project to github
+
 
