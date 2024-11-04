@@ -47,3 +47,7 @@
 | 10/30/24 | Finalized Release 2 Fixes | IC | 50
 | 10/30/24 | Added Read.me Code | OC | 45
 | 10/30/24 | Created Meeting Log | OC | 30
+| Week 11 (11/4-11/10) 
+| 11/4/24 | Working to commit project | IC | 25
+| 11/4/24 | Sprint 10 planning | IC | 25
+
