@@ -49,4 +49,6 @@ November 2024
 
 November 1 (Monday) - In class/Zoom continued to work on committing project to github
 
+November 4 (Monday) - Continue committing project 
+
 
