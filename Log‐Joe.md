@@ -36,7 +36,13 @@
 | 10/23/24 | Updated Wiki, Kanban Board, Release 3 Planning | IN | 50 |
 | 10/25/24 | Github Project Push Testing | OC | 60 |
 | Week 10 (10/28-11/1)
-| 10/28/24 | Organized To-Do for this Week | IN | 50 |
+| 10/28/24 | Organized To-Do for this Week | IC | 50 |
 | 10/29/24 | Successful upload of a test project to a github repo, issues with Distant-Lands Project push | OC | 80 |
 | 10/30/24 | Clean restart of Distant-Lands Unity Project, new Unity Project, saved in a new location on PC, complete reinstall of github LFS | OC |
+| Week 11 (11/4-11/8)
+| 11/4/24 | Git LFS Troubleshooting | IC/OC | 100 |
+| 11/5/24 | Research of Cloud-Based version control | OC | 160 |
+| 11/6/24 | Git LFS / Unity Cloud testing | IN/OC | 100 |
+| 11/8/24 | Project on OneDrive, shared. | IN/OC | 70 |
+| Week 12 (11/11 - 11/15)
 
