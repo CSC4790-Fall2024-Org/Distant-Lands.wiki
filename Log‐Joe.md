@@ -27,13 +27,13 @@
 | 10/04/24 | Gaia Parameter Testing / World Building | OC | 180 |
 | 10/05/24 | World Building / VR Integration Testing | OC | 160 |
 | Week 7 (10/7-10/13)
-| 10/07/24 | Release 2 Presentation | IN | 5 |
+| 10/07/24 | Release 2 Presentation | IC | 5 |
 | 10/09/24 | VR Camera Testing | OC | 60 |
 | Week 8 (10/14-10/20)
 | Fall Break |
 | Week 9 (10/21-10/25)
 | 10/21/24 | VR Camera Testing | OC | 45 |
-| 10/23/24 | Updated Wiki, Kanban Board, Release 3 Planning | IN | 50 |
+| 10/23/24 | Updated Wiki, Kanban Board, Release 3 Planning | IC | 50 |
 | 10/25/24 | Github Project Push Testing | OC | 60 |
 | Week 10 (10/28-11/1)
 | 10/28/24 | Organized To-Do for this Week | IC | 50 |
@@ -42,7 +42,7 @@
 | Week 11 (11/4-11/8)
 | 11/4/24 | Git LFS Troubleshooting | IC/OC | 100 |
 | 11/5/24 | Research of Cloud-Based version control | OC | 160 |
-| 11/6/24 | Git LFS / Unity Cloud testing | IN/OC | 100 |
-| 11/8/24 | Project on OneDrive, shared. | IN/OC | 70 |
+| 11/6/24 | Git LFS / Unity Cloud testing | IC/OC | 100 |
+| 11/8/24 | Project on OneDrive, shared. | IC/OC | 70 |
 | Week 12 (11/11 - 11/15)
 
