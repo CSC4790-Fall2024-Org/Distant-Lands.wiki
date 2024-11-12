@@ -51,7 +51,7 @@ November 1 (Friday) - In class/Zoom continued to work on committing project to g
 
 November 4 (Monday) - Continue committing project 
 
-November 6 (Wednesday) - 
+November 6 (Wednesday) - Testing of LFS and other potential Access Control
 
 November 8 (Friday) - 3:00 P.M. - 7:00 P.M. - Figured out how to give access to unity project
 
