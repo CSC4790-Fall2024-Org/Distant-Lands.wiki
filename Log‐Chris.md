@@ -50,7 +50,7 @@
 | Week 11 (11/4-11/10) 
 | 11/4/24 | Working to commit project | IC | 25
 | 11/4/24 | Sprint 10 planning | IC | 25
-| 11/6/24 | Release 3 Research | IC | 40
+| 11/6/24 | Release 3 Research | OC | 40
 | 11/8/24 | Figured out Cloud Access | OC | 50
 | Week 12 (11/11-17)
 | 11/11/24 | Tested Application | IC | 50
