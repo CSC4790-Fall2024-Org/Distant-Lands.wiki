@@ -50,4 +50,8 @@
 | Week 11 (11/4-11/10) 
 | 11/4/24 | Working to commit project | IC | 25
 | 11/4/24 | Sprint 10 planning | IC | 25
+| 11/8/24 | Figured out Cloud Access | OC | 50
+| Week 12 (11/11-17)
+| 11/11/24 | Tested Application | IC | 50
+| 11/12/24 | Sent Release 2 Regrading email | OC | 10
 
