@@ -47,8 +47,16 @@ October 15 (Sunday) - 3:00 PM - 4:00 PM - Final review of Release 2 demo present
 
 November 2024
 
-November 1 (Monday) - In class/Zoom continued to work on committing project to github
+November 1 (Friday) - In class/Zoom continued to work on committing project to github
 
 November 4 (Monday) - Continue committing project 
+
+November 6 (Wednesday) - 
+
+November 8 (Friday) - 3:00 P.M. - 7:00 P.M. - Figured out how to give access to unity project
+
+November 11 (Monday) - Tested Project
+
+
 
 
