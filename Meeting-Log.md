@@ -57,6 +57,8 @@ November 8 (Friday) - 3:00 P.M. - 7:00 P.M. - Figured out how to give access to 
 
 November 11 (Monday) - Tested Project
 
+November 13 (Wednesday) - Went through Release 3 Checklist
+
 
 
 
