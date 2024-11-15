@@ -55,4 +55,4 @@
 | Week 12 (11/11-17)
 | 11/11/24 | Tested Application | IC | 50
 | 11/12/24 | Sent Release 2 Regrading email | OC | 10
-
+| 11/12/24 | Test Scenarios | IC | 35
