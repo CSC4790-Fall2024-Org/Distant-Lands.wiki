@@ -9,7 +9,7 @@ Skybox Process
 
 VR Integration
 
-Bubble Generation
+Chat AI Integration w/ Gaia AI and Skybox AI
 
      
 
