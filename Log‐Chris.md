@@ -52,7 +52,12 @@
 | 11/4/24 | Sprint 10 planning | IC | 25
 | 11/6/24 | Release 3 Research | OC | 40
 | 11/8/24 | Figured out Cloud Access | OC | 50
-| Week 12 (11/11-17)
+| Week 12 (11/11-11/17)
 | 11/11/24 | Tested Application | IC | 50
 | 11/12/24 | Sent Release 2 Regrading email | OC | 10
 | 11/12/24 | Test Scenarios | IC | 35
+| 11/15/24 | Release 3 Demo planning Finalization | IC | 25
+| 11/15/24 | Updated Github Wiki | IC | 30
+| 11/15/24 | Started Poster Draft/Presentation | OC | 15
+| Week 13 (11/18-11/24)
+
