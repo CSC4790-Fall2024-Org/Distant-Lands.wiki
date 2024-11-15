@@ -59,6 +59,10 @@ November 11 (Monday) - Tested Project
 
 November 13 (Wednesday) - Went through Release 3 Checklist
 
+November 15 (Friday) - Finished plan for Release 3 Demo
+
+November 17 (Sunday) - 12:00 P.M. - 4:00 P.M - Drafted Poster/Powerpoint
+
 
 
 
