@@ -7,9 +7,13 @@ Skybox Process
 3) Integrate Voice Input w/ Skybox Generation
 4) Optimize for 360 Skybox
 
-VR Integration
+Added interactive components to VR World
 
-Chat AI Integration w/ Gaia AI and Skybox AI
+Added Skybox using blockade labs
+
+Added movement animations within VR
+
+
 
      
 
