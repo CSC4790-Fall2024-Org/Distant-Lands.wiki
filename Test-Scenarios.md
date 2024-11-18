@@ -6,6 +6,5 @@
 | 11/16/24 | Landscape and skybox remain stable when viewed in VR | Working | VR, Landscape, and Skybox all work as intended, maintaining stability while in VR, both moving and looking around |
 | 11/~/24 | Application handles unexpected or unclear voice input gracefully | Not Implemented | Voice input recognition is not currently implemented |
 | 11/17/24 | VR Interactable Objects | Working | Adding objects and Assets to the Unity project can be easily converted to a grabbable object with physics by the VR controller hands |
-| 11/17/24 | VR Movement & Turning | Working* | Working as intended, no issues with lagging picture display in the headset or in the game renderer 
-*May have to change movement speed and turn type/speed as others may not be accustomed to fast movement and quick smooth turning, snap turning and slow movement/stationary gameplay could be the outcome for the future |
+| 11/17/24 | VR Movement & Turning | Working* | Working as intended, no issues with lagging picture display in the headset or in the game renderer *May have to change movement speed and turn type/speed as others may not be accustomed to fast movement and quick smooth turning, snap turning and slow movement/stationary gameplay could be the outcome for the future |
 | 11/17/24 | Gaia Player and VR Compatibility | Working | There was an issue with the Gaia generated worlds as the worlds would generate with player, causing the VR camera to be underneath the map, this issue has been resolved and is now working as intended |
