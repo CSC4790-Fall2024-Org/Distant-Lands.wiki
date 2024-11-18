@@ -59,5 +59,6 @@
 | 11/15/24 | Release 3 Demo planning Finalization | IC | 25
 | 11/15/24 | Updated Github Wiki | IC | 30
 | 11/15/24 | Started Poster Draft/Presentation | OC | 15
+| 11/17/24 | Release 3 Presentation | OC | 120 
 | Week 13 (11/18-11/24)
 
