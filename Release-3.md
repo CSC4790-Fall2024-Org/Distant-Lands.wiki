@@ -13,6 +13,8 @@ Added Skybox using blockade labs
 
 Added movement animations within VR
 
+DELIVERABLES IN SEPARATE WIKI PAGES FOR QUICK ACCESS
+
 
 
      
