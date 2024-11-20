@@ -45,4 +45,11 @@
 | 11/6/24 | Git LFS / Unity Cloud testing | IC/OC | 100 |
 | 11/8/24 | Project on OneDrive, shared. | IC/OC | 70 |
 | Week 12 (11/11 - 11/15)
-
+| 11/11/24 | Working voice recognition and implementation | OC | 100 |
+| 11/13/24 | Git log and project flow updating | IC | 50 |
+| 11/14/24 | Discovery of paywall through testing and further research ;-; | OC | 300 |
+| 11/15/24 | Project alternate planning as group | IC/OC | 80 |
+| 11/16/24 | Creating a Gaia world for use in VR, optimizations of VR controls, smoothness, camera | OC | 180 |
+| 11/17/24 | VR physics, Alpha testing, slideshow and poster work for Release 3 with group | OC | 190 | 
+| Week 13 (11/18 - 11/22)
+| 11/18/24 | 
