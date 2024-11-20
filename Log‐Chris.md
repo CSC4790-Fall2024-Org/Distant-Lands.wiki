@@ -61,4 +61,6 @@
 | 11/15/24 | Started Poster Draft/Presentation | OC | 15
 | 11/17/24 | Release 3 Presentation | OC | 120 
 | Week 13 (11/18-11/24)
+| 11/20/24 | Presented Release 3 | IC | 10
+| 
 
