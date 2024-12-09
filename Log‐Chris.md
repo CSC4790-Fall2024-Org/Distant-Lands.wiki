@@ -62,5 +62,10 @@
 | 11/17/24 | Release 3 Presentation | OC | 120 
 | Week 13 (11/18-11/24)
 | 11/20/24 | Presented Release 3 | IC | 10
-| 
+| Week 14 (11/25-12/1)
+| 11/27/24 | Working Polishing Unity World | OC | 50
+| 12/1/24 | Finishing Release 4 Presentation | OC | 30
+| Week 15 (12/2-12/8)
+| 12/4/24 | Practiced Presentation | OC | 15
+| 12/6/24 | Presented Final Project | IC | 120
 
