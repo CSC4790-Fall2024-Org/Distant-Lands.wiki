@@ -63,6 +63,20 @@ November 15 (Friday) - Finished plan for Release 3 Demo
 
 November 17 (Sunday) - 12:00 P.M. - 4:00 P.M - Drafted Poster/Powerpoint
 
+November 20 (Wednesday) - Presented Release 3 
+
+November 27 (Wednesday) -  Working on Polishing Unity World 
+
+December 2024
+
+December 1 (Sunday) - Finishing Release 4 Presentation 
+
+December 4 (Wednesday) - Practiced Presentation
+
+December 6 (Friday) - Presented Final Project
+
+December 9 (Monday) - Finished Final Release Retrospective Assignments 
+
 
 
 
