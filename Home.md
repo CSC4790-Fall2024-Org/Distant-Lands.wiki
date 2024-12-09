@@ -22,8 +22,8 @@ Authors: Joe Favaro and Chris Ferdinand
 # 2. Requirements
 
 ## 2.1 Key User Stories
-| Date | Task Description | IC / OC | Time Spent (min)|
-| ------------- | ------------- |------------- | ------------- |
+| User Story | Status |
+| ------------- | ------------- |
 
 ## 2.2 Requirements Analysis
 [Perspective/Wireframe/Scope] (https://github.com/CSC4790-Fall2024-Org/Distant-Lands/wiki/Release-1)
