@@ -52,4 +52,15 @@
 | 11/16/24 | Creating a Gaia world for use in VR, optimizations of VR controls, smoothness, camera | OC | 180 |
 | 11/17/24 | VR physics, Alpha testing, slideshow and poster work for Release 3 with group | OC | 190 | 
 | Week 13 (11/18 - 11/22)
-| 11/18/24 | 
+| 11/18/24 | VR troubleshooting | OC | 60 |
+| 11/20/24 | Kanban board updating, Final Demo world building | IC/OC | 80 |
+| Week 14 (11/25 - 11/30) 
+| Short Week / Thanksgiving Break |
+| Week 15 (12/01 - 12/06) |
+| 12/01/24 | Final World Building, Transfer of project to laptop, testing | OC | 160 |
+| 12/02/24 | Finishing Final Poster, Demo Testing | IC/OC | 80 |
+| 12/03/24 | Lightening talk practice, Organization of devices and projects for Demo | OC | 90 |
+| 12/04/24 | Final Optimizations / Edits to project file, transferred project to USB due to OneDrive not backing up to cloud in a timely manner | IC/OC | 100 |
+| 12/06/24 | PRESENTATION DAY | IC | 180 |
+| Week 16 (12/09 - 12/11) 
+| 12/09/24 | Github updates, work on finalizing documents | IC | 50 | 
