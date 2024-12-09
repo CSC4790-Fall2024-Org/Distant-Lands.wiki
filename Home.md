@@ -59,7 +59,7 @@ Authors: Joe Favaro and Chris Ferdinand
 ## 7.2 Alpha Test Results
 [Alpha Tests] (https://github.com/CSC4790-Fall2024-Org/Distant-Lands/wiki/Alpha-Test-Results)
 
-##7.3 Known Issues
+## 7.3 Known Issues
 
 # 8. Future Plans for Project
 
