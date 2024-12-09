@@ -16,4 +16,6 @@ Authors: Joe Favaro and Chris Ferdinand
 ## 1.5 Final Demo Video 
 [Joe Link Video] (link OneDrive folder that contains video) ******************
 
+# 2. Requirements
+## 2.1 Key User Stories
 
