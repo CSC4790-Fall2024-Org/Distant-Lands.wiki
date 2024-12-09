@@ -13,5 +13,7 @@ Authors: Joe Favaro and Chris Ferdinand
 (https://github.com/CSC4790-Fall2024-Org/final-presentation-2024/blob/main/lightning-talk/Distant_Lands_Lightning_Talk.pptx)
 ## 1.4 Project Management:
 [Trello Board] (https://github.com/orgs/CSC4790-Fall2024-Org/projects/7)
+## 1.5 Final Demo Video 
+[Joe Link Video] (link OneDrive folder that contains video) ******************
 
 
