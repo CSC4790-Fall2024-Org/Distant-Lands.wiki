@@ -4,3 +4,9 @@ Updated Workflow (11/18/24) - Release 3
 
 ![image](https://github.com/user-attachments/assets/0a3c28d4-6c49-42ea-98d2-fcd8c5f9bae9)
 
+Tech Stack:
+
+Unity (all assets and tools within) - assets store / Gaia.AI
+C# (used to code within Unity)
+MetaQuest (for VR integration)
+
