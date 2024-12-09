@@ -2,8 +2,6 @@ Distant-Lands wiki!
 
 Authors: Joe Favaro and Chris Ferdinand 
 
-[to another page](https://github.com/path/to/your/wiki/Another-page)
-
 # 1. Final Artifact Links
 ## 1.1 Final Abstract
 (https://github.com/CSC4790-Fall2024-Org/final-presentation-2024/blob/main/abstract/Distant-Lands-Abstract.txt)
