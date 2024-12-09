@@ -55,7 +55,7 @@ Authors: Joe Favaro and Chris Ferdinand
 # 8. Future Plans for Project
 
 # 9. Project Retrospective
-##9.1 Reflection
+## 9.1 Reflection
 ## 9.2 Curriculum
 ## 9.3 Advice
 
