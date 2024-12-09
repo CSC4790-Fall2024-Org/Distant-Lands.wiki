@@ -6,7 +6,7 @@ Updated Workflow (11/18/24) - Release 3
 
 Tech Stack:
 
-Unity (all assets and tools within) - assets store / Gaia.AI
-C# (used to code within Unity)
-MetaQuest (for VR integration)
+1. Unity (all assets and tools within) - assets store / Gaia.AI
+2. C# (used to code within Unity)
+3. MetaQuest (for VR integration)
 
