@@ -68,4 +68,6 @@
 | Week 15 (12/2-12/8)
 | 12/4/24 | Practiced Presentation | OC | 15
 | 12/6/24 | Presented Final Project | IC | 120
+| Week 16 (12/9-12/15)
+| 12/9/24 | Finished Release 4 Retrospectives | IC/OC | 90 
 
