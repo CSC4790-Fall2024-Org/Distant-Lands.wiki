@@ -49,7 +49,7 @@ The initial flow chart needed to be updated to fit our project description bette
 
 ## 6.2 Implementation Challenges 
 [Retrospective Release 1-3] https://github.com/CSC4790-Fall2024-Org/Distant-Lands/wiki/Retrospective
-Largest issue by far was the posting to our github repository which we fixed by just using OneDrive instead. The switch from high-end desktop to laptop also required us to limit some of the high quality assets we had but the concept of our application did not change due to this hardware issue.
+// Largest issue by far was the posting to our github repository which we fixed by just using OneDrive instead. The switch from high-end desktop to laptop also required us to limit some of the high quality assets we had but the concept of our application did not change due to this hardware issue.
 
 ## 6.3 Code Samples
 
