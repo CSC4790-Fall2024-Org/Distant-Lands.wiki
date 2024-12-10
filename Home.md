@@ -72,9 +72,9 @@ Realistic chance that we work with Prof Klassner to refine our project and submi
 
 ## 9.1 Reflection
 1. Successes
-Team Collaboration: Effective use of tools and regular meetings ensured smooth workflows.
-Technical Execution: Utilizing reliable technologies like Unity and basic AI facilitated feature implementation.
-Adaptability: Swift adjustments to scope and strategy helped navigate unforeseen challenges.
+i. Team Collaboration: Effective use of tools and regular meetings ensured smooth workflows.
+ii. Technical Execution: Utilizing reliable technologies like Unity and basic AI facilitated feature implementation.
+iii. Adaptability: Swift adjustments to scope and strategy helped navigate unforeseen challenges.
 2. Areas for Improvement
 Planning and Risk Management: A more detailed initial risk assessment could have set more realistic expectations.
 User Engagement: Increased frequency of user testing could have provided more actionable feedback earlier.
