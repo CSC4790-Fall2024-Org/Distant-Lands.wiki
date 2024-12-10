@@ -72,17 +72,17 @@ Realistic chance that we work with Prof Klassner to refine our project and submi
 
 ## 9.1 Reflection
 1. Successes
-i. Team Collaboration: Effective use of tools and regular meetings ensured smooth workflows.
-ii. Technical Execution: Utilizing reliable technologies like Unity and basic AI facilitated feature implementation.
-iii. Adaptability: Swift adjustments to scope and strategy helped navigate unforeseen challenges.
+* Team Collaboration: Effective use of tools and regular meetings ensured smooth workflows.
+* Technical Execution: Utilizing reliable technologies like Unity and basic AI facilitated feature implementation.
+* Adaptability: Swift adjustments to scope and strategy helped navigate unforeseen challenges.
 2. Areas for Improvement
-Planning and Risk Management: A more detailed initial risk assessment could have set more realistic expectations.
-User Engagement: Increased frequency of user testing could have provided more actionable feedback earlier.
-Documentation Consistency: Improved synchronization of documentation with code updates would enhance project clarity.
+* Planning and Risk Management: A more detailed initial risk assessment could have set more realistic expectations.
+* User Engagement: Increased frequency of user testing could have provided more actionable feedback earlier.
+* Documentation Consistency: Improved synchronization of documentation with code updates would enhance project clarity.
 3. Lessons Learned
-Scope Management: Essential to adjust project scope realistically based on available resources.
-Value of Feedback: Regular input from users and team members is crucial for aligning with project goals.
-Planning for the Unexpected: Allocating buffer time for unexpected issues is critical for maintaining project timelines without sacrificing quality.
+* Scope Management: Essential to adjust project scope realistically based on available resources.
+* Value of Feedback: Regular input from users and team members is crucial for aligning with project goals.
+* Planning for the Unexpected: Allocating buffer time for unexpected issues is critical for maintaining project timelines without sacrificing quality.
 
 ## 9.2 Curriculum
 1. PLatform Based Computing - Provides a strong foundation in understanding different computing platforms which is essential when deploying projects in specific environments.
