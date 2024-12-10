@@ -29,12 +29,15 @@ Authors: Joe Favaro and Chris Ferdinand
 [Perspective/Wireframe/Scope] (https://github.com/CSC4790-Fall2024-Org/Distant-Lands/wiki/Release-1)
 
 # 3. Scope Adjustments 
+We had to pivot many different times during the project but nothing too drastic. Wanted to use more AI integration but needed a relatively high budget to do so. Decided to pivot more towards a bit of interaction which was once not on the table at all. Turned our AI driven relaxing world building into an AI driven world created by us that utilizes interaction within VR for relaxation. 
 
 # 4. Risks
 (https://github.com/CSC4790-Fall2024-Org/Distant-Lands/wiki/Risks-and-Mitigations)
 
 # 5. Design
+
 ## 5.1 Design Narrative
+The initial flow chart needed to be updated to fit our project description better. Decided to use a pyramid design because we had a world generation aspect. Our application worked in clear steps that started broad and became more narrow and specific at the top, our new design reflects this change. 
 
 ## 5.2 Design Diagram 
 [Flow Chart] (https://github.com/CSC4790-Fall2024-Org/Distant-Lands/wiki/Flow-Chart-Diagram)
@@ -46,6 +49,7 @@ Authors: Joe Favaro and Chris Ferdinand
 
 ## 6.2 Implementation Challenges 
 [Retrospective Release 1-3] https://github.com/CSC4790-Fall2024-Org/Distant-Lands/wiki/Retrospective
+Largest issue by far was the posting to our github repository which we fixed by just using OneDrive instead. The switch from high-end desktop to laptop also required us to limit some of the high quality assets we had but the concept of our application did not change due to this hardware issue.
 
 ## 6.3 Code Samples
 
@@ -62,10 +66,23 @@ Authors: Joe Favaro and Chris Ferdinand
 ## 7.3 Known Issues
 
 # 8. Future Plans for Project
+Realistic chance that we work with Prof Klassner to refine our project and submit it to the cave competition in April. We feel that there was a lot left on the table for our VR project. We could have done much more without the time constraint caused by the uploading issues during half of the semester. Based on a lot of the current VR games on the market potentially flipping this game for profit could be on the table. 
 
 # 9. Project Retrospective
 
 ## 9.1 Reflection
+1. Successes
+Team Collaboration: Effective use of tools and regular meetings ensured smooth workflows.
+Technical Execution: Utilizing reliable technologies like Unity and basic AI facilitated feature implementation.
+Adaptability: Swift adjustments to scope and strategy helped navigate unforeseen challenges.
+2. Areas for Improvement
+Planning and Risk Management: A more detailed initial risk assessment could have set more realistic expectations.
+User Engagement: Increased frequency of user testing could have provided more actionable feedback earlier.
+Documentation Consistency: Improved synchronization of documentation with code updates would enhance project clarity.
+3. Lessons Learned
+Scope Management: Essential to adjust project scope realistically based on available resources.
+Value of Feedback: Regular input from users and team members is crucial for aligning with project goals.
+Planning for the Unexpected: Allocating buffer time for unexpected issues is critical for maintaining project timelines without sacrificing quality.
 
 ## 9.2 Curriculum
 1. PLatform Based Computing - Provides a strong foundation in understanding different computing platforms which is essential when deploying projects in specific environments.
