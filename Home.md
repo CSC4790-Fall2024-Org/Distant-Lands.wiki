@@ -52,6 +52,8 @@ The initial flow chart needed to be updated to fit our project description bette
 | Largest issue by far was the posting to our github repository which we fixed by just using OneDrive instead. The switch from high-end desktop to laptop also required us to limit some of the high quality assets we had but the concept of our application did not change due to this hardware issue.
 
 ## 6.3 Code Samples
+[Basic Code] https://github.com/CSC4790-Fall2024-Org/Distant-Lands/wiki/Code-Snippets
+| Example of a simple Unity script and a screenshot of a fishing rod object in the world with some parameters
 
 ## 6.4 User Interface 
 
