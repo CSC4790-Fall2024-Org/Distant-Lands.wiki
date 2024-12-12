@@ -1,0 +1,7 @@
+- Performance issues on less powerful hardware
+- World may be too large with too little content 
+- Fishing rod cast script lags Unity so hard it crashes ಥ_ಥ
+- Physics of player model may have too much of an effect on grab interactables within the scene
+- Player can freely teleport into the water, essentially travelling around on the lakebed
+- Issues with playing the scene on less powerful hardware
+- Skybox sources
