@@ -14,3 +14,5 @@ public class NewBehaviourScript : MonoBehaviour
     }
 }
 ```
+
+Unity Project has more instances of 'code' but is in relation to different Unity elements communicating to each other
