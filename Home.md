@@ -67,6 +67,7 @@ The initial flow chart needed to be updated to fit our project description bette
 [Alpha Tests] (https://github.com/CSC4790-Fall2024-Org/Distant-Lands/wiki/Alpha-Test-Results)
 
 ## 7.3 Known Issues
+[Notes on Issues] (https://github.com/CSC4790-Fall2024-Org/Distant-Lands/wiki/Known-Issues)
 
 # 8. Future Plans for Project
 Realistic chance that we work with Prof Klassner to refine our project and submit it to the cave competition in April. We feel that there was a lot left on the table for our VR project. We could have done much more without the time constraint caused by the uploading issues during half of the semester. Based on a lot of the current VR games on the market potentially flipping this game for profit could be on the table. 
