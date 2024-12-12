@@ -48,14 +48,15 @@ The initial flow chart needed to be updated to fit our project description bette
 [Added Tech Stack] (https://github.com/CSC4790-Fall2024-Org/Distant-Lands/wiki/Flow-Chart-Diagram)
 
 ## 6.2 Implementation Challenges 
-[Retrospective Release 1-3] https://github.com/CSC4790-Fall2024-Org/Distant-Lands/wiki/Retrospective
+[Retrospective Release 1-3] (https://github.com/CSC4790-Fall2024-Org/Distant-Lands/wiki/Retrospective)
 | Largest issue by far was the posting to our github repository which we fixed by just using OneDrive instead. The switch from high-end desktop to laptop also required us to limit some of the high quality assets we had but the concept of our application did not change due to this hardware issue.
 
 ## 6.3 Code Samples
-[Basic Code] https://github.com/CSC4790-Fall2024-Org/Distant-Lands/wiki/Code-Snippets
+[Basic Code] (https://github.com/CSC4790-Fall2024-Org/Distant-Lands/wiki/Code-Snippets)
 | Example of a simple Unity script and a screenshot of a fishing rod object in the world with some parameters
 
 ## 6.4 User Interface 
+[Screenshots] (https://github.com/CSC4790-Fall2024-Org/Distant-Lands/wiki/User-Interface)
 
 # 7. Testing
 
